@@ -1,0 +1,33 @@
+# Unity
+[Uu]nity/[Ll]ibrary/
+[Uu]nity/[Tt]emp/
+[Uu]nity/[Oo]bj/
+[Uu]nity/[Bb]uild/
+[Uu]nity/[Bb]uilds/
+[Uu]nity/[Ll]ogs/
+[Uu]nity/[Mm]emoryCaptures/
+[Uu]nity/[Pp]ackages/
+[Uu]nity/[Aa]ssets/[Aa]ssetStoreTools*
+
+# Unity meta files should be committed
+# ![Uu]nity/[Aa]ssets/**/*.meta
+# ![Uu]nity/[Pp]rojectSettings/
+
+# MATLAB
+*.m~
+*.asv
+*.mat
+*.mex*
+*.p
+simulinkcache/
+slprj/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files that often get too big
+*.dylib
+*.so
+*.dll
+*.bundle
